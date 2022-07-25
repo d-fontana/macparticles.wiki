@@ -13,4 +13,4 @@ Things to mention, either briefly here and then later on in dedicated pages, or 
 - The simulation process is structured in two parts,
   - acceptance (has the particle been detected?)
   - reconstruction (how/how well are the relevant physical variables reconstructed by the detector? Resolution is the quantitative measure of this)
-- 
+- departures from the original code (this should definitely be in dedicated pages).
