@@ -1,5 +1,3 @@
-Macparticles documentation on LHCb data
-==========================
 # Introduction
 
 Due to the increased luminosity of modern particle detectors, traditional Monte Carlo techniques for the generation of synthetic data need to be substituted by more efficient algorithms. The macparticles interface provides a faster alternative to traditional methods by using a combination of Neural Network (NN) and Boosted Decision Tree (BDT) classifiers.
