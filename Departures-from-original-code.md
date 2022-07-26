@@ -8,5 +8,5 @@ Depends on how things develop, but for now recall what has been changed:
   - DTResPred.py (from line 21 to line 32 and probably some more)
 - RunAcceptanceTraining.C
   - AcceptancePlotter.h (line 22 and 31, line 59)
-  - KersWithGaus.py (line 31)
+  - KerasWithGaus.py (line 31)
   - BDT.py (line 24)
